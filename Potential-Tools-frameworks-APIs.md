@@ -1,10 +1,10 @@
 Listed here are potential tools, frameworks or APIs we can research and use for the project.
 
-
-## Unit testing
+## Tools currently used:
 
 Nunit - Download here https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnit3TestAdapter .Then Go to Visual Studio > Manage NUget packages > Browse > Then install Nunit
 
+MySQL.data - Go to Visual studio > Manage Nuget packages > Browse > Search MySQL.data > Install. Go to https://dev.mysql.com/downloads/windows/visualstudio/https://dev.mysql.com/downloads/windows/visualstudio/ and download then install.
 
 ## Handling phone calls
 
