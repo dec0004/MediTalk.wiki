@@ -3,7 +3,8 @@ Listed here are potential tools, frameworks or APIs we can research and use for 
 
 ## Unit testing
 
-Nunit - Download here https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnit3TestAdapter
+Nunit - Download here https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnit3TestAdapter .Then Go to Visual Studio > Manage NUget packages > Browse > Then install Nunit
+
 
 ## Handling phone calls
 
