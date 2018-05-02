@@ -11,7 +11,8 @@
 3. The user shall be able to request a choice of dinner.
 4. The user shall be able to request a shower
 5. The user shall be able to make an appointment for a visitor
-6. 
+6. The user shall be able to set an alarm
+7. The user shall be able to request an emergency on all forms 
 
 
 Product Backlog Requirements:
