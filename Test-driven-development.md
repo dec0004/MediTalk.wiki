@@ -10,3 +10,8 @@ Regression testing
 is the repetition of 
 previously executed 
 test cases for the purpose of finding defects
+
+3/05/2018 -  RUnning through prototype to find bugs
+1. Password shows
+2. when logging out previous details show
+3.
