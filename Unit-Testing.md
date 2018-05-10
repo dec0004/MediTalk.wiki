@@ -17,5 +17,12 @@ unit test 1: Test that when the resident does press the button, staff are alerte
 unit test 2: Dialog box should pop up that notifies the resident that help is on the way.
 unit test 3: Test that the button can be clicked on
 
+2.
+
+Staff members should be able to order or filter requests by their importance/priority
+
+unit test: 1: There should be a column in the list of requests, that shows priority.
+unit test 2: Ensure that when resident creates a request, it's priority is stored in the database
+
 
 
