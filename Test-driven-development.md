@@ -42,6 +42,9 @@ Test Steps:
 Expected Results
 -->User should be prompted with a warning for incorrect details.
 
+
+
+
 ## Title: EMERGENCY REQUEST
 
 ### Sub Title: - Test resident can make emergency request
@@ -57,3 +60,9 @@ Test Steps:
 
 Expected Outcome
 -->The resident should be prompted with message whenever clicking button. Request should also display for admin login.
+
+## Title: TEST FOOD/DRINK REQUEST
+
+### Sub Title: - Test user can see options for cold, hot and warm breakfast
+
+Description: 
