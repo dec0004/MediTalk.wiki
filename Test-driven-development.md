@@ -140,3 +140,31 @@ Test Steps:
 Expected Outcome
 --> Depending on option chosen either bath or shower and time recorded, the chosen details should be output to request list
 
+
+## Title: Using alarm feature
+
+### Sub Title: - Test if residents can set alarms, view existing alarms and delete existing alarms
+
+Test Steps:
+1. Set an alarm
+2. See if existing alarm updates
+3. Delete existing alarm and see if it dissapears
+4. Completed
+
+Expected Outcome
+--> Alarm feature should allow alarm setting, deleting and viewing all to work without fail
+
+
+## Title: Request General Assistance
+
+### Sub Title: - See if general assistance button works
+
+Test Steps:
+1. Ensure resident can click on button
+2. See if messagebox pops up and confirms
+3. View request table to see if updated correctly.
+4. Completed
+
+Expected Outcome
+--> Request list should update if a resident requests assistance. Messagebox should also show up.
+
