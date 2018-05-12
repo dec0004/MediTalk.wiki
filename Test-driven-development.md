@@ -63,6 +63,80 @@ Expected Outcome
 
 ## Title: TEST FOOD/DRINK REQUEST
 
-### Sub Title: - Test user can see options for cold, hot and warm breakfast
+### Sub Title: - Test resident can see options for cold, hot and warm breakfast and make a choice
 
-Description: 
+Description: A user should be able to see different options for cold warm and hot depending on what they select
+
+Test Steps:
+1. Click options for cold, warm then hot
+2. Analyse whether options change for each option
+3. Choose an option
+4. See if a messagebox shows to confirm choice
+5. See if request list is updated with choice
+6. Completed
+
+Expected Outcome
+--> A user should be able to make a choice and have it recorded. View the outcome.
+
+### Sub Title: - Test resident can see options for cold, hot and warm lunch and make a choice
+
+Description: A user should be able to see different options for cold warm and hot depending on what they select
+
+Test Steps:
+1. Click options for cold, warm then hot
+2. Analyse whether options change for each option
+3. Choose an option
+4. See if a messagebox shows to confirm choice
+5. See if request list is updated with choice
+6. Completed
+
+Expected Outcome
+--> A user should be able to make a choice and have it recorded. View the outcome.
+
+### Sub Title: - Test resident can see options for Dinner and make a choice
+
+Description: A user should be able to see options dynamically update to choose from
+
+Test Steps:
+1. Analyse whether options exist for dinner.
+3. Choose an option
+4. See if a messagebox shows to confirm choice
+5. See if request list is updated with choice
+6. Completed
+
+Expected Outcome
+--> A user should be able to make a choice and have it recorded. View the outcome.
+
+### Sub Title: - Test resident can see options hot and cold drinks.
+
+Description: A user should be able to see different options for cold and hot depending on what they select
+
+Test Steps:
+1. Click options for cold then hot
+2. Analyse whether options change for each option
+3. Choose an option
+4. See if a messagebox shows to confirm choice
+5. See if request list is updated with choice
+6. Completed
+
+Expected Outcome
+--> A user should be able to make a choice and have it recorded. View the outcome.
+
+
+
+## Title: Shower choice
+
+### Sub Title: - Test if a resident can make an option for a bath and a shower and record what time they want it
+
+Test Steps:
+1. Click one option
+2. Choose a time
+3. See if messagebox confirms option chosen
+4. See if Request list updated with bathing option
+5. Check if time is also recorded
+6. Repeat steps with other option
+7. Completed
+
+Expected Outcome
+--> Depending on option chosen either bath or shower and time recorded, the chosen details should be output to request list
+
