@@ -5,7 +5,7 @@ Test cases ensure that Test driven development is followed for the iteration to 
 
 
 # TEST CASES FOR RESIDENT FUNCTIONALITY
-
+__________________________________________________________________________________________________________________________
 ## Title: LOGIN ABILITY
 ---------------------------------------------------------------------------------------------------------------------------
 ### Sub Title: - Correct user login (resident)
@@ -46,7 +46,7 @@ Test Steps
 Expected Outcome
 --> It is important to see if a user is logged out when clicking button, but also that previous details of user are errased when logging out.
 
-
+__________________________________________________________________________________________________________________________
 ## Title: EMERGENCY REQUEST
 ---------------------------------------------------------------------------------------------------------------------------
 ### Sub Title: - Test resident can make emergency request
@@ -63,6 +63,7 @@ Test Steps:
 Expected Outcome
 -->The resident should be prompted with message whenever clicking button. Request should also display for admin login.
 
+__________________________________________________________________________________________________________________________
 ## Title: TEST FOOD/DRINK REQUEST
 ---------------------------------------------------------------------------------------------------------------------------
 ### Sub Title: - Test resident can see options for cold, hot and warm breakfast and make a choice
@@ -125,7 +126,7 @@ Expected Outcome
 --> A user should be able to make a choice and have it recorded. View the outcome.
 
 
-
+__________________________________________________________________________________________________________________________
 ## Title: Shower choice
 ---------------------------------------------------------------------------------------------------------------------------
 ### Sub Title: - Test if a resident can make an option for a bath and a shower and record what time they want it
@@ -145,6 +146,7 @@ Expected Outcome
 --> Depending on option chosen either bath or shower and time recorded, the chosen details should be output to request list
 
 
+__________________________________________________________________________________________________________________________
 ## Title: Using alarm feature
 ---------------------------------------------------------------------------------------------------------------------------
 ### Sub Title: - Test if residents can set alarms, view existing alarms and delete existing alarms
@@ -161,6 +163,7 @@ Expected Outcome
 --> Alarm feature should allow alarm setting, deleting and viewing all to work without fail
 
 
+__________________________________________________________________________________________________________________________
 ## Title: Request General Assistance
 ---------------------------------------------------------------------------------------------------------------------------
 ### Sub Title: - See if general assistance button works
@@ -177,6 +180,7 @@ Expected Outcome
 --> Request list should update if a resident requests assistance. Messagebox should also show up.
 
 
+__________________________________________________________________________________________________________________________
 ## Title: Test visitor options
 ---------------------------------------------------------------------------------------------------------------------------
 ### Sub Title: - Test whether a resident can record and schedule a visit with the persons name, lastname, time and date
@@ -196,6 +200,7 @@ Expected Outcome
 
 # TEST CASES FOR ADMIN FUNCTIONALITY
 
+__________________________________________________________________________________________________________________________
 ## Title: LOGIN ABILITY
 
 ---------------------------------------------------------------------------------------------------------------------------
