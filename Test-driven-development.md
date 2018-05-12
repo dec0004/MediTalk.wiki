@@ -1,7 +1,10 @@
 # PLAN FOR TEST DRIVEN DEVELOPMENT
 Test cases to be implemented for iterations. Created by Product owner.
+These test cases are deliverable to iteration 1 of the project. 
+Test cases ensure that Test driven development is followed for the iteration to ensure product is accurate.
 
-# TEST CASES:
+
+# TEST CASES FOR RESIDENT FUNCTIONALITY
 
 ## Title: LOGIN ABILITY
 ### Sub Title: - Correct user login (resident)
@@ -17,19 +20,6 @@ Test Steps:
 Expected results
 --> Resident should be granted access with correct login details
 
-### Sub Title: - Correct user login (admin)
-
-Description: Test if an admin can log in using their login credentials
-
-Test Steps:
-1. Ensure admin has Username
-2. Ensure admin has password
-3. See if admin can be taken to list of made requests
-4. completed
-
-Expected Results
--->Admin should be granted access with correct details and be taken to a list of requests made by residents
-
 ### Sub Title: - Incorrect login information
 
 Description: Test whether an incorrect login information supplied denies access
@@ -42,7 +32,18 @@ Test Steps:
 Expected Results
 -->User should be prompted with a warning for incorrect details.
 
+### Sub Title: - Logout option
 
+Description: A user should be able to log out when clicking on button on homepage
+
+Test Steps
+1. Click logout button
+2. See if confirmation box displays
+3. Check if once logged out, username and password are errased to prevent logging back in without inputting new user
+4. Completed
+
+Expected Outcome
+--> It is important to see if a user is logged out when clicking button, but also that previous details of user are errased when logging out.
 
 
 ## Title: EMERGENCY REQUEST
@@ -128,6 +129,8 @@ Expected Outcome
 
 ### Sub Title: - Test if a resident can make an option for a bath and a shower and record what time they want it
 
+Description: A user should be able to record bathing options
+
 Test Steps:
 1. Click one option
 2. Choose a time
@@ -145,6 +148,8 @@ Expected Outcome
 
 ### Sub Title: - Test if residents can set alarms, view existing alarms and delete existing alarms
 
+Description: A user should have functionality of alarm options to use.
+
 Test Steps:
 1. Set an alarm
 2. See if existing alarm updates
@@ -159,6 +164,8 @@ Expected Outcome
 
 ### Sub Title: - See if general assistance button works
 
+Description: A general assistance button on homepage should be useable for residents
+
 Test Steps:
 1. Ensure resident can click on button
 2. See if messagebox pops up and confirms
@@ -168,3 +175,51 @@ Test Steps:
 Expected Outcome
 --> Request list should update if a resident requests assistance. Messagebox should also show up.
 
+
+## Title: Test visitor options
+
+### Sub Title: - Test whether a resident can record and schedule a visit with the persons name, lastname, time and date
+
+Description: A resident must be able to communicate their needs for a visit through the form
+
+Test Steps:
+1. See if a user can enter all required information
+2. Submit request and analyze whether all text boxes record information to request list
+3. Check if button shows pop up message when clicking
+4. Completed
+
+Expected Outcome
+--> All options should record when inputting and clicking submit
+
+
+
+# TEST CASES FOR ADMIN FUNCTIONALITY
+
+## Title: LOGIN ABILITY
+
+### Sub Title: - Correct user login (admin)
+
+Description: Test if an admin can log in using their login credentials
+
+Test Steps:
+1. Ensure admin has Username
+2. Ensure admin has password
+3. See if admin can be taken to list of made requests
+4. completed
+
+Expected Results
+-->Admin should be granted access with correct details and be taken to a list of requests made by residents
+
+
+### Sub Title: - Test deleting of requests (admin)
+
+Description: To test if an admin can check requests as completed and have them removed or archived
+
+Test Steps:
+1. Log in as an admin
+2. View request list and click an option
+3. Mark as completed and see whether option was removed
+4. Completed
+
+Expected Results
+-->Request should be removed from table 
