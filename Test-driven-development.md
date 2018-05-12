@@ -1,17 +1,18 @@
 PLAN FOR TEST DRIVEN DEVELOPMENT
 Unit testing as iteration one is developed. Continuous testing as methods are created in the program'
 
-System testing 
-is the execution of the software in its final 
-configuration, including integration with other software and 
-hardware systems.
-
-Regression testing 
-is the repetition of 
-previously executed 
-test cases for the purpose of finding defects
+# TEST CASES:
 
-3/05/2018 -  RUnning through prototype to find bugs
-1. Password shows
-2. when logging out previous details show
-3.
+## # Title: LOGIN ABILITY
+### Sub Title: - Correct user login (resident)
+
+Description: To test if a resident can sign in with correct details
+
+Test Steps:
+1. Ensure resident has Username
+2. Ensure resident has Password
+3. See if a resident can be taken to homepage
+4. Completed
+
+Expected results
+--> Resident should be granted access with correct login details
