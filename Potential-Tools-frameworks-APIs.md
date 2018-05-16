@@ -8,13 +8,21 @@ Listed here are potential tools, frameworks or APIs we can research and use for 
 
 **Trello** - Used to create our backlog and show progress through our boards
 
-**Nunit** - Download here https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnit3TestAdapter .Then Go to Visual Studio > Manage NUget packages > Browse > Then install Nunit
+**Nunit** - Used for unit testing
 
-Visual Studio -  To create our c# application with windows forms
+To install: Download here https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnit3TestAdapter . Then Go to Visual Studio > Manage NUget packages > Browse > Then install Nunit
 
-**#MySQL** 
--Mysql for visual studio needs to be used to connect a windows form to a database on a remote server
--mysql Connector for the driver
+Visual Studio - To create our c# application with windows forms
+
+## Handling server connection
+
+**MySQL** - Used to store all data we will use. Ask Jordan for connection details
+
+**Mysql for visual studio** - Needs to be used to connect a windows form to a database on a remote server
+
+MySQL package for Visual studio - used to connect to the MySQL database through Visual studio
+
+To use: 
 
 1. Go to Visual studio > Manage Nuget packages > Browse > Search MySQL.data > Install. 
 
